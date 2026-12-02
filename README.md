@@ -1,34 +1,3 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · rishi02soni</sub></p>
-<h1>Rishi Soni</h1>
-<h2>Aspiring SDE</h2>
-<p>Senior SA @microsoft | MEEE @microsoft | Founder | Mentor | 300+ Sessions | Public Speaker | Turning ideas into code</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Bhilai · Building at Microsoft</sub></p>
-<p><a href="https://github.com/rishi02soni">GitHub</a> &nbsp;·&nbsp; <a href="https://stal-wart-iota.vercel.app">Website</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/167216843?u=720d15adb336047d4a57d7a1869eba24921400ab&amp;v=4" width="180" alt="Rishi Soni GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · Jupyter Notebook · JavaScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>130 repositories · 262 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>1,922 contributions · 214 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Senior SA @microsoft | MEEE @microsoft | Founder | Mentor | 300+ Sessions | Public Speaker | Turning ideas into code</sub></p>
 
 <h2>Proof at a glance</h2>
 
