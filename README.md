@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · rishi02soni</sub></p>
 <h1>Rishi Soni</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Aspiring SDE</h2>
 <p>Senior SA @microsoft | MEEE @microsoft | Founder | Mentor | 300+ Sessions | Public Speaker | Turning ideas into code</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Bhilai · Building at Microsoft</sub></p>
