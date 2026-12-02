@@ -12,11 +12,6 @@
 
 ## Rishi here — Fast mind, Clean code, Zero noise ;
 
-🧑‍🎓``` Senior Microsoft Student Ambassador  ```
-
-``` Founder | Tech Mentor | Building Rentlessly ```
-
-
 ---
 
 
