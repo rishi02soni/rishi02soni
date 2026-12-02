@@ -163,15 +163,6 @@ Building at the intersection of **AI, backend engineering, and cloud**, with a f
 </picture>
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>49% of public code</sub></td>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>27% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>7% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>5% of public code</sub></td>
-<td width="20%" align="center"><strong>Java</strong><br /><sub>3% of public code</sub></td>
-</tr>
-</table>
 
 <h2>Consistency signal</h2>
 
